@@ -1,0 +1,276 @@
+:root {
+    --app-blue: #246bfd;
+    --app-blue-dark: #1f4ea7;
+    --app-border: #e7eaf0;
+    --app-muted: #697586;
+    --app-surface: #ffffff;
+    --app-background: #f6f8fb;
+}
+
+body {
+    min-width: 320px;
+    background: var(--app-background);
+    color: #1f2937;
+    font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.auth-page {
+    min-height: 100vh;
+    background: #fff;
+}
+
+.auth-brand {
+    color: var(--app-blue);
+    font-size: clamp(2rem, 4vw, 3.1rem);
+    font-weight: 800;
+    letter-spacing: .16em;
+    text-decoration: none;
+}
+
+.auth-kicker {
+    color: var(--app-muted);
+    font-size: .9rem;
+    margin-bottom: 0;
+}
+
+.auth-title {
+    font-size: 1.65rem;
+    font-weight: 700;
+    letter-spacing: -.03em;
+}
+
+.auth-card {
+    width: min(100%, 360px);
+}
+
+.auth-visual {
+    align-items: center;
+    background:
+        linear-gradient(145deg, rgba(41, 96, 205, .88) 0 22%, transparent 22% 42%, rgba(69, 90, 184, .78) 42% 62%, transparent 62%),
+        linear-gradient(35deg, #153d8d 0 19%, #2858bb 19% 39%, #7182d2 39% 56%, #224597 56% 75%, #aeb4e9 75% 100%);
+    display: flex;
+    justify-content: center;
+    min-height: 42vh;
+    overflow: hidden;
+    position: relative;
+}
+
+.auth-visual::before,
+.auth-visual::after {
+    border: 1px solid rgba(255, 255, 255, .25);
+    content: "";
+    position: absolute;
+    transform: rotate(32deg);
+}
+
+.auth-visual::before {
+    height: 125%;
+    left: 31%;
+    top: -12%;
+    width: 26%;
+}
+
+.auth-visual::after {
+    height: 110%;
+    right: 21%;
+    top: 13%;
+    width: 32%;
+}
+
+.auth-visual-copy {
+    color: #fff;
+    max-width: 420px;
+    padding: 2rem;
+    position: relative;
+    text-align: center;
+    z-index: 1;
+}
+
+.auth-visual-copy h2 {
+    font-weight: 700;
+}
+
+.form-control:focus {
+    border-color: rgba(36, 107, 253, .6);
+    box-shadow: 0 0 0 .25rem rgba(36, 107, 253, .13);
+}
+
+.app-navbar {
+    background: #fff;
+    border-bottom: 1px solid var(--app-border);
+    min-height: 64px;
+}
+
+.app-logo {
+    color: var(--app-blue);
+    font-size: 1.05rem;
+    font-weight: 800;
+    letter-spacing: .08em;
+}
+
+.content-shell {
+    margin: 0 auto;
+    max-width: 1280px;
+    padding: 1.5rem clamp(1rem, 4vw, 3rem) 3rem;
+}
+
+.page-heading {
+    font-size: 1.65rem;
+    font-weight: 700;
+    letter-spacing: -.03em;
+    margin: 0;
+}
+
+.page-subtitle {
+    color: var(--app-muted);
+    margin: .3rem 0 0;
+}
+
+.table-card {
+    background: var(--app-surface);
+    border: 1px solid var(--app-border);
+    border-radius: .75rem;
+    box-shadow: 0 .25rem 1rem rgba(31, 41, 55, .04);
+    overflow: hidden;
+}
+
+.toolbar {
+    align-items: center;
+    background: #fbfcfe;
+    border-bottom: 1px solid var(--app-border);
+    display: flex;
+    gap: .45rem;
+    min-height: 66px;
+    padding: .75rem 1rem;
+}
+
+.toolbar-spacer {
+    flex: 1;
+}
+
+.toolbar-filter {
+    max-width: 260px;
+}
+
+.toolbar .btn {
+    white-space: nowrap;
+}
+
+.users-table {
+    margin-bottom: 0;
+    min-width: 780px;
+}
+
+.users-table th {
+    background: #fff;
+    border-bottom-width: 1px;
+    color: #151b26;
+    font-size: .82rem;
+    font-weight: 700;
+    padding: .9rem 1rem;
+    vertical-align: middle;
+}
+
+.users-table td {
+    border-color: var(--app-border);
+    padding: .9rem 1rem;
+    vertical-align: middle;
+}
+
+.users-table .selection-cell {
+    padding-right: .25rem;
+    text-align: center;
+    width: 52px;
+}
+
+.user-name {
+    color: #18212f;
+    font-weight: 650;
+}
+
+.user-email {
+    color: #3e4a5c;
+}
+
+.user-meta,
+.last-login {
+    color: var(--app-muted);
+    font-size: .85rem;
+}
+
+.status-badge {
+    border-radius: 999px;
+    display: inline-flex;
+    font-size: .75rem;
+    font-weight: 700;
+    padding: .36rem .62rem;
+}
+
+.status-active {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.status-unverified {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.status-blocked {
+    background: #fee2e2;
+    color: #b42318;
+}
+
+.users-table .blocked-user .user-name,
+.users-table .blocked-user .user-email {
+    color: #8b919b;
+    text-decoration: line-through;
+}
+
+.users-table .blocked-user .user-meta,
+.users-table .blocked-user .last-login {
+    color: #9ca3af;
+}
+
+.empty-state {
+    color: var(--app-muted);
+    padding: 3.5rem 1rem;
+    text-align: center;
+}
+
+.empty-state .bi {
+    color: #aab3c1;
+    display: block;
+    font-size: 2rem;
+    margin-bottom: .75rem;
+}
+
+.table-responsive {
+    scrollbar-color: #ccd4e0 transparent;
+}
+
+@media (max-width: 991.98px) {
+    .auth-visual {
+        min-height: 260px;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .toolbar {
+        flex-wrap: wrap;
+    }
+
+    .toolbar-spacer {
+        display: none;
+    }
+
+    .toolbar-filter {
+        flex-basis: 100%;
+        max-width: none;
+        order: 10;
+    }
+
+    .toolbar .btn-text-on-small {
+        font-size: .82rem;
+    }
+}
